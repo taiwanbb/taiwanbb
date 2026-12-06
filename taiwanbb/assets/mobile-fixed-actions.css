@@ -1,0 +1,58 @@
+/* Narrow-screen controls: keep utilities in the page flow so they never cover content. */
+@media (max-width: 560px) {
+  .side-quick-actions {
+    position: static;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: max-content;
+    max-width: calc(100vw - 20px);
+    margin: 18px auto 24px;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid #d7e5ec;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 8px 24px rgba(5, 49, 100, 0.16);
+    transform: none;
+  }
+
+  .side-quick-action {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .side-quick-action-top:not(.is-visible) {
+    display: none;
+  }
+
+  /* The global row already provides home, LINE and phone actions. */
+  .fengxin-cable-pricing-quick-actions {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .side-quick-actions {
+    gap: 3px;
+    padding: 4px;
+  }
+
+  .side-quick-action {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .side-quick-action svg {
+    width: 17px;
+    height: 17px;
+  }
+}
