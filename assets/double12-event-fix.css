@@ -1,0 +1,4 @@
+/* Double 12 posters: undo single-poster grid placement and image override */
+#employee-event-price-offer>.employee-event-price-edm{grid-column:1;grid-row:auto}
+#employee-event-price-offer>.employee-event-plan-showcase{grid-row:auto}
+#employee-event-price-offer .employee-event-price-edm img{content:normal}
