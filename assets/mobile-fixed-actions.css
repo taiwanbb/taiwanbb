@@ -1,5 +1,5 @@
 /* Narrow-screen controls: keep utilities in the page flow so they never cover content. */
-@media (max-width: 560px) {
+@media (max-width: 1300px) {
   .side-quick-actions {
     position: static;
     top: auto;
